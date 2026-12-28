@@ -3,7 +3,7 @@
 An end-to-end implementation and benchmarking suite for the research paper:  
 **"Saliency-Aware Semantic Communication Framework for Rate-Adaptive Image Transmission"**  
 *(IEEE Conference Template 397)*  
-**Authors:** Ajay Bhardwaj, Gunti Bharath Mani Kumar, K. Kiranmai, G. Geethika (SRM University-AP)
+**Authors:** Ajay Bhardwaj, Gunti Bharath Mani Kumar (SRM University-AP)
 
 ---
 
@@ -224,7 +224,7 @@ Output visualization is saved to `outputs/figures/demo_visual_result.png`.
 ```bibtex
 @inproceedings{bhardwaj2026saliency,
   title={Saliency-Aware Semantic Communication Framework for Rate-Adaptive Image Transmission},
-  author={Bhardwaj, Ajay and Kumar, Gunti Bharath Mani and Kiranmai, K. and Geethika, G.},
+  author={Bhardwaj, Ajay and Kumar, Gunti Bharath Mani kumar.},
   booktitle={IEEE Conference Proceedings},
   year={2026}
 }
