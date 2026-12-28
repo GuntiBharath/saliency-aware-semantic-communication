@@ -1,0 +1,5 @@
+Method,Bits per Image (Relative) ↓,Energy Efficiency (Relative) ↑
+Uniform DeepJSCC,1.0,1.0
+Saliency-guided JPEG,1.34,0.78
+Saliency-guided fixed-rate SemCom,0.91,1.12
+Proposed,0.73,1.41
